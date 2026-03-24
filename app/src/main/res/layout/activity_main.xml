@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_vertical"
+    android:padding="32dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Állatkert Menü"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textAlignment="center"
+        android:layout_marginBottom="40dp"/>
+
+    <Button
+        android:id="@+id/btnAddNewAnimal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Új állat rögzítése"
+        android:textSize="18sp"
+        android:layout_marginBottom="16dp"/>
+
+    <Button
+        android:id="@+id/btnToggleList"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Állatok listája ▼"
+        android:textSize="18sp"
+        android:layout_marginBottom="8dp"/>
+
+    <LinearLayout
+        android:id="@+id/subMenuLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone"
+        android:paddingStart="32dp"
+        android:paddingEnd="32dp"
+        android:layout_marginBottom="16dp">
+
+        <Button
+            android:id="@+id/btnDiurnal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="☀️ Nappali állatok"
+            android:backgroundTint="#FFC107"/>
+
+        <Button
+            android:id="@+id/btnNocturnal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🌙 Éjszakai állatok"
+            android:backgroundTint="#3F51B5"/>
+    </LinearLayout>
+
+</LinearLayout>
